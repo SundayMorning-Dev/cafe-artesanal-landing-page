@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/img/logofox.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Raposa & Grão</title>
+  </head>
+  <body class="min-h-screen bg-fundo1 text-espresso">
+    <header>
+      <nav
+        class="navbar fixed top-0 z-[999] flex h-15 w-full items-center justify-center bg-baunilha1/30 shadow-[0_10px_20px_rgba(0,0,0,0.1)] backdrop-blur-[10px]"
+      >
+        <div
+          class="navbar-container flex w-full max-w-[1600px] items-center justify-between px-8 py-0"
+        >
+          <a
+            href="index.html"
+            class="navbar-logo flex cursor-pointer items-center gap-2.5 font-nunito text-[2rem] font-semibold text-titulo1 no-underline"
+          >
+            <img
+              src="img/logofox.png"
+              alt="Ícone da Logo"
+              class="navbar-logo-img h-[40px] w-auto object-contain"
+            />
+            Raposa&Grão
+          </a>
+
+          <button
+            class="navbar-toggle group relative z-[999] block cursor-pointer min-[881px]:hidden"
+          >
+            <span
+              class="mx-auto my-[5px] block h-[3px] w-[25px] bg-espresso transition-all duration-300 ease-in-out group-[.active]:translate-y-[8px] group-[.active]:rotate-45"
+            ></span>
+            <span
+              class="mx-auto my-[5px] block h-[3px] w-[25px] bg-espresso transition-all duration-300 ease-in-out group-[.active]:opacity-0"
+            ></span>
+            <span
+              class="mx-auto my-[5px] block h-[3px] w-[25px] bg-espresso transition-all duration-300 ease-in-out group-[.active]:-translate-y-[8px] group-[.active]:-rotate-45"
+            ></span>
+          </button>
+
+          <ul
+            class="navbar-menu fixed top-0 right-0 hidden h-screen w-[250px] list-none flex-col items-start gap-6 bg-baunilha1/95 px-6 pt-20 shadow-xl backdrop-blur-md [&.active]:flex min-[881px]:static min-[881px]:flex min-[881px]:h-auto min-[881px]:w-auto min-[881px]:flex-row min-[881px]:items-center min-[881px]:gap-4 min-[881px]:bg-transparent min-[881px]:p-0 min-[881px]:shadow-none min-[881px]:backdrop-blur-none"
+          >
+            <li>
+              <a
+                href="#home"
+                class="active inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="#sobre"
+                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
+                >Sobre</a
+              >
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
+                >Serviços</a
+              >
+            </li>
+            <li>
+              <a
+                href="#blog"
+                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
+                >Blog</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contato"
+                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- SEÇÃO HOME -->
+
+    <section
+      id="home"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-start justify-center bg-[url('/img/image1.png')] bg-cover bg-center bg-no-repeat px-8 pt-20 pb-5"
+    >
+      <div class="flex absolute contain h-[3%] w-full">
+        <img src="\img\logo2.png" alt="" />
+        <a></a>
+      </div>
+      <h2
+        class="mb-5 max-w700px] animate-[subirSuave_0.8s_ease-out_forwards] text-2xl leading-[1.2] font-display text-titulo1 md:text-[3.1rem]"
+      >
+        Bem-vindo à Raposa&Grão: <br />
+        O café saboroso e quentinho
+      </h2>
+      <a
+        href="#sobre"
+        class="mt-6 inline-block rounded-[30px] bg-button1 px-9 py-4 text-[1.2rem] font-black text-titulo1 no-underline shadow-[0_4px_15px_rgba(0,0,0,0.2)] transition-all duration-300 hover:-translate-y-[3px] hover:bg-button2 hover:shadow-[0_6px_20px_rgba(0,0,0,0.4)] active:-translate-y-[1px]"
+      >
+        Conheça nossos cafés
+      </a>
+    </section>
+
+    <!-- SEÇÃO SOBRE -->
+    <section
+      id="sobre"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-[#fdf3e6] px-8 pt-10 pb-5"
+    >
+      <!-- 1- Bloco superior de cards -->
+      <div class="mb-10 flex w-full flex-col gap-5 md:flex-row">
+        <div
+          class="flex flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo2 p-5"
+        >
+          <img
+            src="img/grãocafe.png"
+            alt="Ícone Grão"
+            class="h-[90px] w-[90px] shrink-0 object-contain transition-all duration-400 ease-in-out hover:scale-110 hover:drop-shadow-[4px_4px_0px_#351d14]"
+          />
+          <p class="m-0 text-2xl leading-[1.3] font-black text-titulo1">
+            <strong>1. Grãos Premium</strong><br />(origem única)
+          </p>
+        </div>
+
+        <div
+          class="flex flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo2 p-5"
+        >
+          <img
+            src="img/cafeteira.png"
+            alt="Ícone Cafeteira"
+            class="h-[90px] w-[90px] shrink-0 object-contain transition-all duration-400 ease-in-out hover:scale-110 hover:drop-shadow-[4px_4px_0px_#351d14]"
+          />
+          <p class="m-0 text-2xl leading-[1.3] font-black text-titulo1">
+            <strong>2. Torra Artesanal</strong>
+          </p>
+        </div>
+
+        <div
+          class="flex flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo2 p-5"
+        >
+          <img
+            src="img/raposinha.png"
+            alt="Ícone Raposinha"
+            class="h-[90px] w-[90px] shrink-0 object-contain transition-all duration-400 ease-in-out hover:scale-110 hover:drop-shadow-[4px_4px_0px_#351d14]"
+          />
+          <p class="m-0 text-2xl leading-[1.3] font-black text-titulo1">
+            <strong>3. Toque de Aconchego</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- 2- Bloco de conteúdo -->
+      <div class="flex w-full flex-col items-stretch gap-10 lg:flex-row">
+        <!-- Coluna esquerda (texto) -->
+        <div class="flex-1 rounded-2xl bg-fundo2 p-8 text-left md:p-10">
+          <h2 class="animar-subir mb-1 text-[2.5rem] font-bold text-titulo1">
+            Sobre nossa toca
+          </h2>
+          <h3 class="mb-5 text-[1.1rem] font-medium text-titulo2">
+            High-end focado no café
+          </h3>
+          <p class="text-[1.05rem] leading-[1.6] text-titulo1">
+            Escondida do ritmo acelerado da rotina, a Raposa&Grão é um
+            verdadeiro refúgio para os sentidos. Desde o momento em que se cruza
+            a porta, o aroma marcante de grãos selecionados e torrados com
+            perfeição abraça o visitante, anunciando que ali o café é levado a
+            sério. Cada xícara é o resultado de uma curadoria minuciosa de cafés
+            de alta qualidade, preparados com precisão artesanal para extrair as
+            notas mais ricas e complexas de cada grão. Mas a experiência vai
+            muito além do paladar. O ambiente foi desenhado sob o conceito mais
+            puro de cozy: a iluminação suave e quente dança pelas texturas de
+            madeira e tijolos aparentes, enquanto poltronas generosas e sofás de
+            veludo convidam a desacelerar. Seja para mergulhar nas páginas de um
+            bom livro, focar em um projeto pessoal ou compartilhar uma conversa
+            sussurrada.
+          </p>
+        </div>
+
+        <!-- Coluna direita (imagem) -->
+        <div class="flex-1">
+          <img
+            src="img/image7.png"
+            alt="Interior aconchegante da cafeteria"
+            class="h-full w-full rounded-2xl object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO CARDÁPIO -->
+    <section
+      id="cardapio"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 pt-10 pb-16"
+    >
+      <div class="mb-36 w-full text-left md:mb-[170px]">
+        <h2 class="mb-1 font-nunito text-[2.8rem] font-bold text-titulo1">
+          Suas Fases, Seu Café
+        </h2>
+        <p class="text-[1.1rem] text-titulo2">
+          Escolha o café que combina com o seu momento
+        </p>
+      </div>
+
+      <div
+        class="flex w-full flex-col items-stretch justify-between gap-28 px-4 lg:flex-row lg:gap-[30px] lg:px-[90px]"
+      >
+        <!-- Card 1 -->
+        <div
+          class="group relative flex h-[300px] min-w-0 flex-1 flex-col justify-start rounded-[20px] bg-[linear-gradient(to_top,rgba(74,44,17,0.95),rgba(74,44,17,0.4)),url('/img/fundo1.png')] bg-cover bg-center px-5 pt-[110px] pb-[30px]"
+        >
+          <div
+            class="absolute top-0 left-1/2 h-[150px] w-[150px] -translate-x-1/2 -translate-y-[60%] rounded-full border-4 border-suspiro bg-espuma-de-leite shadow-[0_8px_20px_rgba(0,0,0,0.15)] transition-all duration-400 ease-in-out group-hover:border-white group-hover:shadow-[0_0_25px_15px_rgba(255,255,255,1)]"
+          >
+            <img
+              src="img/cafe3.png"
+              alt="Espresso"
+              class="ml-[5px] h-[110%] w-full object-contain drop-shadow-[0_15px_20px_rgba(0,0,0,0.3)] transition-all duration-400 ease-in-out group-hover:scale-125 group-hover:drop-shadow-[0_10px_15px_rgba(255,255,255,1)]"
+            />
+          </div>
+          <div class="text-center text-[20px] text-fundo1">
+            <h3 class="block font-serif font-extrabold">
+              The espresso Mudshake
+            </h3>
+            <p class="mt-2 text-base font-light">
+              Um espresso encorpoado misturado com calda artesanal de chocolate
+              belga e pedaços de cookies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="group relative flex h-[300px] min-w-0 flex-1 flex-col justify-start rounded-[20px] bg-[linear-gradient(to_top,rgba(74,44,17,0.95),rgba(74,44,17,0.4)),url('/img/fundo2.png')] bg-cover bg-center px-5 pt-[110px] pb-[30px]"
+        >
+          <div
+            class="absolute top-0 left-1/2 h-[150px] w-[150px] -translate-x-1/2 -translate-y-[60%] rounded-full border-4 border-suspiro bg-espuma-de-leite shadow-[0_8px_20px_rgba(0,0,0,0.15)] transition-all duration-400 ease-in-out group-hover:border-white group-hover:shadow-[0_0_25px_15px_rgba(255,255,255,1)]"
+          >
+            <img
+              src="img/cafe1.png"
+              alt="Velvet Choco Latte"
+              class="ml-[10px] h-full w-full object-contain drop-shadow-[0_15px_20px_rgba(0,0,0,0.3)] transition-all duration-400 ease-in-out group-hover:scale-125 group-hover:drop-shadow-[0_10px_15px_rgba(255,255,255,1)]"
+            />
+          </div>
+          <div class="text-center text-[20px] text-fundo1">
+            <h3 class="block font-serif font-extrabold">Velvet Choco Latte</h3>
+            <p class="mt-2 text-base font-light">
+              Textura aveludada de leite vaporizado com blend exclusivo de cacau
+              e um toque sutil de baunilha.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="group relative flex h-[300px] min-w-0 flex-1 flex-col justify-start rounded-[20px] bg-[linear-gradient(to_top,rgba(74,44,17,0.95),rgba(74,44,17,0.4)),url('/img/fundo3.png')] bg-cover bg-center px-5 pt-[110px] pb-[30px]"
+        >
+          <div
+            class="absolute top-0 left-1/2 h-[150px] w-[150px] -translate-x-1/2 -translate-y-[60%] rounded-full border-4 border-suspiro bg-espuma-de-leite shadow-[0_8px_20px_rgba(0,0,0,0.15)] transition-all duration-400 ease-in-out group-hover:border-white group-hover:shadow-[0_0_25px_15px_rgba(255,255,255,1)]"
+          >
+            <img
+              src="img/cafe7.png"
+              alt="Caramel Macciato"
+              class="-mt-[15px] ml-[5px] h-[110%] w-full object-contain drop-shadow-[0_15px_20px_rgba(0,0,0,0.3)] transition-all duration-400 ease-in-out group-hover:scale-125 group-hover:drop-shadow-[0_10px_15px_rgba(255,255,255,1)]"
+            />
+          </div>
+          <div class="text-center text-[20px] text-fundo1">
+            <h3 class="block font-serif font-extrabold">Caramel Macciato</h3>
+            <p class="mt-2 text-base font-light">
+              Camadas perfeitas de leite cremoso, espresso premium e uma
+              generosa finalização de caramelo salgado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO PRODUTOS -->
+    <section
+      id="produtos"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 py-[60px]"
+    >
+      <div class="mb-10 w-full text-center">
+        <h2 class="mb-1 font-serif text-[2.5rem] font-bold text-titulo1">
+          Cafés que aquecem o coração
+        </h2>
+        <p class="text-[2rem] text-titulo2">Cafés de altíssima qualidade</p>
+      </div>
+
+      <div class="flex w-full flex-col gap-8 lg:flex-row">
+        <!-- Produto 1 -->
+        <div class="flex flex-1 flex-col items-center lg:mx-6">
+          <div
+            class="mb-4 flex h-[340px] w-full items-center justify-center rounded-[20px] border-[5px] border-titulo2 bg-fundo2 p-4"
+          >
+            <img
+              src="img/image4.png"
+              alt="café brisa tranquila"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="text-center">
+            <h3 class="mb-1 font-nunito text-[1.4rem] font-bold text-titulo1">
+              Brisa Tranquila
+            </h3>
+            <span class="text-base font-medium text-titulo2">250g</span>
+          </div>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="flex flex-1 flex-col items-center lg:mx-6">
+          <div
+            class="mb-4 flex h-[340px] w-full items-center justify-center rounded-[20px] border-[5px] border-titulo2 bg-fundo2 p-4"
+          >
+            <img
+              src="img/image5.png"
+              alt="café sonhos tranquilos"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="text-center">
+            <h3 class="mb-1 font-nunito text-[1.4rem] font-bold text-titulo1">
+              Sonhos Tranquilos
+            </h3>
+            <span class="text-base font-medium text-titulo2">250g</span>
+          </div>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="flex flex-1 flex-col items-center lg:mx-6">
+          <div
+            class="mb-4 flex h-[340px] w-full items-center justify-center rounded-[20px] border-[5px] border-titulo2 bg-fundo2 p-4"
+          >
+            <img
+              src="img/image6.png"
+              alt="café sombra da manhã"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="text-center">
+            <h3 class="mb-1 font-nunito text-[1.4rem] font-bold text-titulo1">
+              Sombra da Manhã
+            </h3>
+            <span class="text-base font-medium text-titulo2">250g</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco inferior: Comunidade -->
+      <div
+        class="mt-12 flex w-full flex-row flex-wrap gap-5 rounded-[25px] bg-fundo2 p-8"
+      >
+        <div class="mb-4 w-full text-left text-titulo1">
+          <h2 class="text-[2rem] font-black text-titulo1">
+            Conheça nossa comunidade
+          </h2>
+          <p class="text-[1.7rem] font-light text-titulo2">Eventos e posts</p>
+        </div>
+
+        <div
+          class="flex min-w-[240px] flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo3 p-5"
+        >
+          <img
+            src="img/fdcafe1.png"
+            alt="raposinha2"
+            class="h-[90px] w-[90px] shrink-0 rounded-[35px] object-cover"
+          />
+          <div class="min-w-0 flex-1 text-left">
+            <p
+              class="m-0 break-words text-2xl leading-[1.3] font-black text-titulo1"
+            >
+              <strong>Novo café especial!</strong><br />
+              <span class="text-[1.1rem] font-semibold opacity-80"
+                >prove o novo café especial</span
+              >
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex min-w-[240px] flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo3 p-5"
+        >
+          <img
+            src="img/pepo1.jpg"
+            alt="raposinha2"
+            class="h-[90px] w-[90px] shrink-0 rounded-[35px] object-cover"
+          />
+          <div class="min-w-0 flex-1 text-left">
+            <p
+              class="m-0 break-words text-2xl leading-[1.3] font-black text-titulo1"
+            >
+              <strong>Novo café especial!</strong><br />
+              <span class="text-[1.1rem] font-semibold opacity-80"
+                >prove o novo café especial</span
+              >
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex min-w-[240px] flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo3 p-5"
+        >
+          <img
+            src="img/pepo2.png"
+            alt="raposinha2"
+            class="h-[90px] w-[90px] shrink-0 rounded-[35px] object-cover"
+          />
+          <div class="min-w-0 flex-1 text-left">
+            <p
+              class="m-0 break-words text-2xl leading-[1.3] font-black text-titulo1"
+            >
+              <strong>Novo café especial!</strong><br />
+              <span class="text-[1.1rem] font-semibold opacity-80"
+                >prove o novo café especial</span
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SERVIÇOS -->
+    <section
+      id="servicos"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 pt-10 pb-20"
+    >
+      <!-- Bloco superior: Newsletter -->
+      <div
+        class="mb-16 w-full rounded-[25px] bg-[linear-gradient(90deg,#603813_0%,#b8733359_45%,rgba(96,56,19,0.13)_100%),url('/img/image8.png')] bg-cover bg-right bg-no-repeat px-8 py-12 shadow-[0_10px_30px_rgba(0,0,0,0.05)] md:px-[60px] md:py-[50px]"
+      >
+        <div class="max-w-[600px] text-left">
+          <h2
+            class="mb-6 font-nunito text-3xl leading-[1.2] font-bold text-white md:text-[2.3rem]"
+          >
+            Assine para receber nossos<br />Abraços e Ofertas especiais
+          </h2>
+
+          <div
+            class="mb-4 flex w-full max-w-[500px] flex-col gap-4 sm:flex-row"
+          >
+            <input
+              type="email"
+              placeholder="Entre com seu Email"
+              class="flex-1 rounded-[30px] border-none bg-white px-8 py-5 text-base outline-none placeholder:text-[0.95rem] placeholder:italic placeholder:text-[#888888]"
+            />
+            <button
+              type="submit"
+              class="cursor-pointer rounded-[30px] border-none bg-button1 px-10 py-4 text-base font-bold text-white transition-colors duration-300 hover:bg-button2"
+            >
+              se inscreva
+            </button>
+          </div>
+
+          <p
+            class="m-0 font-serif text-[1.2rem] italic tracking-[0.5px] text-[#f5e6d3]"
+          >
+            Fique por dentro de todas as novidades!
+          </p>
+        </div>
+      </div>
+
+      <!-- Bloco inferior: Testemunhos -->
+      <div class="w-full rounded-[25px] bg-fundo2 p-8 md:p-10">
+        <div class="mb-14 w-full text-left">
+          <h2 class="mb-1 text-[2.5rem] font-bold text-titulo1">
+            Nossos reviews
+          </h2>
+          <p class="text-base text-titulo2">Clientes de todo País</p>
+        </div>
+
+        <div class="flex w-full flex-col gap-6 md:flex-row">
+          <!-- Depoimento 1 -->
+          <div class="flex flex-1 flex-col items-center">
+            <div
+              class="relative mb-5 flex w-full flex-col items-center justify-center rounded-2xl bg-white px-5 py-8"
+            >
+              <div
+                class="mb-4 h-[75px] w-[75px] shrink-0 overflow-hidden rounded-full bg-[#ccc] shadow-[0_4px_10px_rgba(0,0,0,0.1)]"
+              >
+                <img
+                  src="img/profilepic1.png"
+                  alt="cliente"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+              <blockquote
+                class="m-0 mb-5 text-center text-[1.1rem] font-semibold text-[#111111]"
+              >
+                "O café que faltava no meu dia"
+              </blockquote>
+              <div class="flex gap-2">
+                <span class="h-2 w-2 rounded-full bg-[#603813]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
+              </div>
+            </div>
+            <h3 class="m-0 text-[1.3rem] font-bold text-black">pipi popo</h3>
+          </div>
+
+          <!-- Depoimento 2 -->
+          <div class="flex flex-1 flex-col items-center">
+            <div
+              class="relative mb-5 flex w-full flex-col items-center justify-center rounded-2xl bg-white px-5 py-8"
+            >
+              <div
+                class="mb-4 h-[75px] w-[75px] shrink-0 overflow-hidden rounded-full bg-[#ccc] shadow-[0_4px_10px_rgba(0,0,0,0.1)]"
+              >
+                <img
+                  src="img/profilepic1.png"
+                  alt="cliente"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+              <blockquote
+                class="m-0 mb-5 text-center text-[1.1rem] font-semibold text-[#111111]"
+              >
+                "O café que faltava no meu dia"
+              </blockquote>
+              <div class="flex gap-2">
+                <span class="h-2 w-2 rounded-full bg-[#603813]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
+              </div>
+            </div>
+            <h3 class="m-0 text-[1.3rem] font-bold text-black">pipi popo</h3>
+          </div>
+
+          <!-- Depoimento 3 -->
+          <div class="flex flex-1 flex-col items-center">
+            <div
+              class="relative mb-5 flex w-full flex-col items-center justify-center rounded-2xl bg-white px-5 py-8"
+            >
+              <div
+                class="mb-4 h-[75px] w-[75px] shrink-0 overflow-hidden rounded-full bg-[#ccc] shadow-[0_4px_10px_rgba(0,0,0,0.1)]"
+              >
+                <img
+                  src="img/profilepic1.png"
+                  alt="cliente"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+              <blockquote
+                class="m-0 mb-5 text-center text-[1.1rem] font-semibold text-[#111111]"
+              >
+                "O café que faltava no meu dia"
+              </blockquote>
+              <div class="flex gap-2">
+                <span class="h-2 w-2 rounded-full bg-[#603813]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
+              </div>
+            </div>
+            <h3 class="m-0 text-[1.3rem] font-bold text-black">pipi popo</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO BLOG / KIT PERSONALIZADO -->
+    <section
+      id="blog"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 py-[60px]"
+    >
+      <div
+        class="grid w-full grid-cols-1 items-stretch gap-12 lg:grid-cols-[1.1fr_0.9fr]"
+      >
+        <!-- Coluna da esquerda -->
+        <div class="flex h-full flex-col text-left">
+          <h2
+            class="mb-1 font-nunito text-[2.8rem] leading-[1.2] font-bold text-titulo1"
+          >
+            Leve o aconchego para casa
+          </h2>
+          <span class="mb-5 block text-[1.9rem] text-titulo2">
+            Faça seu pedido & acesse
+          </span>
+          <p class="mb-8 text-[1.2rem] leading-relaxed font-bold text-titulo1">
+            Escolha seus itens favoritos para criar um presente único, que conta
+            histórias, une pessoas e traz mais aconchego para a rotina.
+          </p>
+
+          <div
+            class="relative min-h-[280px] w-full flex-1 overflow-hidden rounded-[20px]"
+          >
+            <img
+              src="img/image2.png"
+              alt="Kit Raposa e grão"
+              class="absolute inset-0 h-full w-full rounded-[20px] object-cover"
+            />
+          </div>
+        </div>
+
+        <!-- Coluna da direita: Formulário -->
+        <div class="h-full">
+          <div
+            class="h-full w-full rounded-[24px] border-2 border-titulo1 bg-transparent p-8 md:p-9"
+          >
+            <h3
+              class="mt-0 mb-6 text-left font-nunito text-[2rem] leading-[1.2] font-bold text-titulo1"
+            >
+              Personalize seu kit de presentes perfeito
+            </h3>
+
+            <form class="flex flex-col gap-5">
+              <!-- Campo 1: Grão -->
+              <div class="flex flex-col gap-2 text-left">
+                <label class="text-base font-bold text-titulo1"
+                  >Escolha grão</label
+                >
+                <div class="relative w-full">
+                  <select
+                    name="grao"
+                    class="w-full cursor-pointer appearance-none rounded-[20px] border-2 border-titulo1 bg-transparent py-3 pr-10 pl-5 text-base text-titulo1 outline-none"
+                  >
+                    <option value="">Selecione o grão</option>
+                    <option value="sombra-manha">Sombra da Manhã (250g)</option>
+                    <option value="abraco-noturno">
+                      Abraço Noturno (250g)
+                    </option>
+                    <option value="floresta-tropical">
+                      Floresta Tropical (250g)
+                    </option>
+                    <option value="brisa-tranquila">
+                      Brisa Tranquila (250g)
+                    </option>
+                  </select>
+                  <i
+                    class="bx bx-chevron-down bx-sm pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-[1.4rem] text-titulo1"
+                  ></i>
+                </div>
+              </div>
+
+              <!-- Campo 2: Escolha Mimo -->
+              <div class="flex flex-col gap-2 text-left">
+                <label class="text-base font-bold text-titulo1"
+                  >Escolha Mimo</label
+                >
+                <div
+                  class="flex w-full flex-col gap-3 rounded-xl border-2 border-titulo1 px-5 py-4"
+                >
+                  <label
+                    class="flex cursor-pointer items-center gap-2.5 text-base text-cafe-torrado"
+                  >
+                    <input
+                      type="radio"
+                      name="mimo"
+                      value="caneca"
+                      checked
+                      class="accent-button1"
+                    />
+                    Caneca
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-center gap-2.5 text-base text-cafe-torrado"
+                  >
+                    <input
+                      type="radio"
+                      name="mimo"
+                      value="ecobag"
+                      class="accent-button1"
+                    />
+                    Ecobag
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-center gap-2.5 text-base text-cafe-torrado"
+                  >
+                    <input
+                      type="radio"
+                      name="mimo"
+                      value="adesivos"
+                      class="accent-button1"
+                    />
+                    Adesivos
+                  </label>
+                </div>
+              </div>
+
+              <!-- Campo 3: Escolha Embalagem -->
+              <div class="flex flex-col gap-2 text-left">
+                <label class="text-base font-bold text-titulo1"
+                  >Escolha embalagem</label
+                >
+                <div class="relative w-full">
+                  <select
+                    name="embalagem"
+                    class="w-full cursor-pointer appearance-none rounded-[20px] border-2 border-titulo1 bg-transparent py-3 pr-10 pl-5 text-base text-titulo1 outline-none"
+                  >
+                    <option value="">Escolha embalagem</option>
+                    <option value="caixa-madeira">
+                      Caixa de madeira artesanal
+                    </option>
+                    <option value="sacola-cozy">Sacola kraft cozy</option>
+                  </select>
+                  <i
+                    class="bx bx-chevron-down bx-sm pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-[1.4rem] text-titulo1"
+                  ></i>
+                </div>
+              </div>
+
+              <button
+                type="submit"
+                class="mt-2.5 w-full cursor-pointer rounded-[30px] border-none bg-button1 p-4 text-[1.1rem] font-bold text-white transition-colors duration-300 hover:bg-button2"
+              >
+                Adicionar Kit ao Carrinho
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTATO -->
+    <footer class="w-full bg-[#3d2211] py-10">
+      <section
+        id="contato"
+        class="mx-auto max-w-[1600px] bg-[#3d2211] px-8 pt-12 pb-8 font-sans text-fundo1"
+      >
+        <div
+          class="flex flex-col items-start justify-between gap-10 text-left md:flex-row"
+        >
+          <!-- Coluna 1: Marca -->
+          <div class="flex-[1.5]">
+            <h2
+              class="m-0 mb-1 font-serif text-5xl leading-[1.1] font-bold text-[#fdf5eb]"
+            >
+              Raposa<br />& Grão
+            </h2>
+            <p class="m-0 text-[1.2rem] tracking-[1px] text-[#c9b195]">
+              Cafeteria
+            </p>
+          </div>
+
+          <!-- Coluna 2: Sobre -->
+          <div class="flex-1">
+            <h3 class="mt-0 mb-5 text-[1.1rem] font-bold text-white">Sobre</h3>
+            <ul class="m-0 list-none space-y-3 p-0">
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Company</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Assinatura & Blog</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Kits & Grãos</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Nossa História</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Ache uma Loja</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Coluna 3: Legal -->
+          <div class="flex-1">
+            <h3 class="mt-0 mb-5 text-[1.1rem] font-bold text-white">Legal</h3>
+            <ul class="m-0 list-none space-y-3 p-0">
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Termos de Uso</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Cookie Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Carreiras</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Contatos</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Coluna 4: Suporte -->
+          <div class="flex-1">
+            <h3 class="mt-0 mb-5 text-[1.1rem] font-bold text-white">
+              Suporte
+            </h3>
+            <ul class="m-0 list-none space-y-3 p-0">
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Atendimento</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Aplicativo</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Fale Conosco</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
+                  >Suporte</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Telefone -->
+        <div class="my-5 w-full text-right">
+          <span class="text-[1.4rem] font-bold tracking-[0.5px] text-white">
+            XX-0000-000
+          </span>
+        </div>
+
+        <hr class="mt-2.5 mb-5 border-0 border-t-[3px] border-white/10" />
+
+        <!-- Base inferior -->
+        <div
+          class="flex flex-col items-center justify-between gap-2 text-[0.85rem] text-[#a38c76] sm:flex-row"
+        >
+          <p class="m-0">&copy; 2026 Raposa & Grão. All rights reserved.</p>
+          <div>
+            <a
+              href="#"
+              class="font-bold text-white no-underline hover:underline"
+              >Follow us</a
+            >
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
