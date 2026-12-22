@@ -2,17 +2,39 @@
 @import url("https://fonts.googleapis.com/css2?family=Alata&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+SA:wght@100..400&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
 
 @theme {
+  --font-display: "Playfair Display", "Lora", Georgia, serif; /*titulo bonito*/
   --font-nunito: "Nunito", sans-serif;
   --font-alata: "Alata", sans-serif;
   --font-caslon: "Libre Caslon Condensed", serif;
   --font-playwrite: "Playwrite AU SA", cursive;
-  --font-display: "Playfair Display", "Lora", Georgia, serif;
   --font-sans:
     "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-lora: "Lora", serif;
   --font-fran: "Fraunces", serif --font- --color-titulo1: #351d14;
 
-  
+  --color-titulo1: #351d14;
+  --color-titulo2: #7d5a3e;
+  --color-titulo3: #4a2c11;
+  --color-button1: #c46338;
+  --color-button2: #ff843d;
+  --color-fundo1: #fcf3e5;
+  --color-fundo2: #f3e3cd;
+  --color-fundo3: #e6ceb2;
+
+  --color-espresso: #351d14;
+  --color-cafe-torrado: #4a2c11;
+  --color-capuccino: #7d5a3e;
+  --color-baunilha1: #fcf3e5;
+  --color-baunilha2: #f3e3cd;
+  --color-baunilha3: #e6ceb2;
+  --color-cafe-com-leite: #bc8a5f;
+  --color-suspiro: #fcfbf9;
+  --color-chantilly: #f9f5f0;
+  --color-espuma-de-leite: #f3eae1;
+}
+
+:root {
+  --color-titulo1: #351d14;
   --color-titulo2: #7d5a3e;
   --color-titulo3: #4a2c11;
   --color-button1: #c46338;
@@ -55,4 +77,64 @@
 .animar-subir.visivel {
   opacity: 1;
   transform: translateY(0);
+}
+
+@keyframes subirSuave {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.subir-agora {
+  animation: subirSuave 0.8s ease-out forwards;
+}
+
+@keyframes deslizarDireita {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.deslizar-direita {
+  animation: deslizarDireita 0.8s ease-out forwards;
+}
+
+@keyframes revelarCorrenteza {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.efeito-correnteza {
+  animation: revelarCorrenteza 1s ease-out forwards;
+}
+
+@keyframes correntezaSuave {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    transform: translateX(-15px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: translateX(0);
+  }
+}
+
+.correntezasuave {
+  animation: correntezaSuave 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
