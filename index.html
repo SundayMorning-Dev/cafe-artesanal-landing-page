@@ -52,46 +52,61 @@
             ></span>
           </button>
 
-          <ul
-            class="navbar-menu fixed top-0 right-0 hidden h-screen w-[250px] list-none flex-col items-start gap-6 bg-baunilha1/95 px-6 pt-20 shadow-xl backdrop-blur-md [&.active]:flex min-[881px]:static min-[881px]:flex min-[881px]:h-auto min-[881px]:w-auto min-[881px]:flex-row min-[881px]:items-center min-[881px]:gap-4 min-[881px]:bg-transparent min-[881px]:p-0 min-[881px]:shadow-none min-[881px]:backdrop-blur-none"
-          >
-            <li>
-              <a
-                href="#home"
-                class="active inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
-                >Home</a
-              >
-            </li>
-            <li>
-              <a
-                href="#sobre"
-                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
-                >Sobre</a
-              >
-            </li>
-            <li>
-              <a
-                href="#servicos"
-                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
-                >Serviços</a
-              >
-            </li>
-            <li>
-              <a
-                href="#blog"
-                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
-                >Blog</a
-              >
-            </li>
-            <li>
-              <a
-                href="#contato"
-                class="inline-block whitespace-nowrap rounded-full border-2 border-transparent px-7 py-2 text-[1.2rem] font-medium text-espresso no-underline transition-all duration-500 hover:border-white hover:bg-[#c58b6ac7] hover:text-[#181717]"
-                >Contato</a
-              >
-            </li>
-          </ul>
+          <!-- Links de Navegação (Desktop) -->
+    <ul class="hidden md:flex items-center gap-2 font-medium text-titulo2">
+      <li>
+        <a href="#home" class="px-4 py-2 rounded-full hover:bg-button1/10 hover:text-button1 transition-colors">Início</a>
+      </li>
+      <li>
+        <a href="#sobre" class="px-4 py-2 rounded-full hover:bg-button1/10 hover:text-button1 transition-colors">Sobre</a>
+      </li>
+      <li>
+        <a href="#cardapio" class="px-4 py-2 rounded-full hover:bg-button1/10 hover:text-button1 transition-colors">Cardápio</a>
+      </li>
+      <li>
+        <a href="#produtos" class="px-4 py-2 rounded-full hover:bg-button1/10 hover:text-button1 transition-colors">Loja</a>
+      </li>
+      <li>
+        <a href="#servicos" class="px-4 py-2 rounded-full hover:bg-button1/10 hover:text-button1 transition-colors">Comunidade</a>
+      </li>
+    </ul>
+
+    <!-- Ações: Sininho, Carrinho e Menu Mobile -->
+    <div class="flex items-center gap-2 sm:gap-3">
+      
+      <!-- Sininho de Notificações (Container pronto para o balão futuro) -->
+      <div class="relative" id="container-notificacoes">
+        <button 
+          id="btn-notificacoes"
+          type="button"
+          aria-label="Notificações"
+          class="relative p-2.5 rounded-full text-titulo1 hover:bg-button1/10 hover:text-button1 transition-colors cursor-pointer"
+        >
+          <i class='bx bx-bell text-2xl'></i>
+          <!-- Bolinha indicadora de nova notificação -->
+          <span class="absolute top-2 right-2.5 w-2.5 h-2.5 bg-button1 rounded-full ring-2 ring-fundo1 animate-pulse"></span>
+        </button>
+        
+        
         </div>
+          <!-- Carrinho de Compras (Abre em outra aba ou página carrinho.html) -->
+      <a 
+        href="carrinho.html" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        aria-label="Ir para o carrinho de compras"
+        class="relative flex items-center gap-2 px-3.5 py-2 rounded-full bg-button1/10 text-titulo1 hover:bg-button1 hover:text-white transition-all duration-300 group"
+      >
+        <i class='bx bx-shopping-bag text-2xl'></i>
+        <span class="hidden sm:inline text-sm font-semibold">Carrinho</span>
+        <!-- Placeholder do contador de itens -->
+        <span 
+          id="contador-carrinho" 
+          class="min-w-[20px] h-5 px-1.5 flex items-center justify-center text-xs font-bold bg-button1 text-white group-hover:bg-white group-hover:text-button1 rounded-full transition-colors"
+        >
+          0
+        </span>
+      </a>
       </nav>
     </header>
 
