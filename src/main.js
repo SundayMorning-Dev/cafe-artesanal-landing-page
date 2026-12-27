@@ -21,25 +21,30 @@ document.querySelectorAll(".select-wrapper select").forEach((select) => {
   });
 });
 
-// animação simples de subir, basta por (class="animar-subir") no objeto de preferencia xuxu
+/*===============ANIMAÇÃO=================*/
+
+// animação de entrada ao rolar a tela, basta por a classe no objeto xuxu
 document.addEventListener("DOMContentLoaded", () => {
   const observador = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        // Condição rígida: só adiciona a classe se o elemento entrar na área visível
         if (entry.isIntersecting) {
           entry.target.classList.add("visivel");
-          observador.unobserve(entry.target); // Para de vigiar para não repetir o efeito
+          observador.unobserve(entry.target);
         }
       });
     },
     {
-      threshold: 0.15, // Espera 15% do título aparecer na tela
-      rootMargin: "0px 0px -50px 0px", // Margem de segurança para o rodapé
+      threshold: 0.1, // Reduzido para disparar com mais facilidade
+      rootMargin: "0px 0px -30px 0px",
     },
   );
 
-  // Captura todos os elementos que possuem o nosso modelo de animação
-  const elementosParaAnimar = document.querySelectorAll(".animar-subir");
+  // Captura todas as suas classes de animação de uma vez
+  const seletor =
+    ".animar-subir, .subir-agora, .deslizar-direita, .deslizar-esquerda, .efeito-correnteza, .correntezasuave";
+
+  const elementosParaAnimar = document.querySelectorAll(seletor);
+
   elementosParaAnimar.forEach((elemento) => observador.observe(elemento));
 });

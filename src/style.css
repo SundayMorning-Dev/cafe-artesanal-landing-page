@@ -55,6 +55,9 @@
   --color-espuma-de-leite: #f3eae1;
 }
 
+/* =========================================
+   KEYFRAMES 
+   ========================================= */
 @keyframes subirSuave {
   from {
     opacity: 0;
@@ -64,34 +67,6 @@
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-.animar-subir {
-  opacity: 0;
-  transform: translateY(30px);
-  transition:
-    opacity 0.8s ease-out,
-    transform 0.8s ease-out;
-}
-
-.animar-subir.visivel {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-@keyframes subirSuave {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.subir-agora {
-  animation: subirSuave 0.8s ease-out forwards;
 }
 
 @keyframes deslizarDireita {
@@ -105,10 +80,6 @@
   }
 }
 
-.deslizar-direita {
-  animation: deslizarDireita 0.8s ease-out forwards;
-}
-
 @keyframes revelarCorrenteza {
   from {
     clip-path: inset(0 100% 0 0);
@@ -116,10 +87,6 @@
   to {
     clip-path: inset(0 0 0 0);
   }
-}
-
-.efeito-correnteza {
-  animation: revelarCorrenteza 1s ease-out forwards;
 }
 
 @keyframes correntezaSuave {
@@ -135,6 +102,68 @@
   }
 }
 
+@keyframes deslizarEsquerda {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.deslizar-esquerda {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.deslizar-esquerda.visivel {
+  animation: deslizarEsquerda 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* =========================================
+   ESTADO INICIAL (Escondido antes do scroll)
+   ========================================= */
+.animar-subir,
+.subir-agora,
+.deslizar-direita {
+  opacity: 0;
+}
+
+.efeito-correnteza,
 .correntezasuave {
-  animation: correntezaSuave 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  opacity: 0;
+  /* Se você aplicou em um <span> ou <a>, isso garante que a animação funcione: */
+  display: inline-block;
+}
+
+.efeito-correnteza.visivel {
+  opacity: 1;
+  animation: revelarCorrenteza 1.8s ease-out forwards;
+}
+
+.correntezasuave.visivel {
+  animation: correntezaSuave 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* =========================================
+   ESTADO ATIVO (Dispara ao ganhar .visivel)
+   ========================================= */
+.animar-subir.visivel,
+.subir-agora.visivel {
+  animation: subirSuave 0.8s ease-out forwards;
+}
+
+.deslizar-direita.visivel {
+  animation: deslizarDireita 0.8s ease-out forwards;
+}
+
+.efeito-correnteza.visivel {
+  opacity: 1;
+  animation: revelarCorrenteza 1.8s ease-out forwards;
+}
+
+.correntezasuave.visivel {
+  animation: correntezaSuave 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }

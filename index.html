@@ -161,7 +161,7 @@
           <img
             src="/img/grãocafe.png"
             alt="Ícone Grão"
-            class="h-14 w-14 shrink-0 object-contain transition-all duration-300 ease-in-out hover:scale-110 hover:drop-shadow-[3px_3px_0px_#351d14]"
+            class="h-14 w-14 shrink-0 object-contain transition-all duration-300 ease-in-out "
           />
           <div>
             <h3
@@ -182,7 +182,7 @@
           <img
             src="/img/cafeteira.png"
             alt="Ícone Cafeteira"
-            class="h-14 w-14 shrink-0 object-contain transition-all duration-300 ease-in-out hover:scale-110 hover:drop-shadow-[3px_3px_0px_#351d14]"
+            class="h-14 w-14 shrink-0 object-contain transition-all duration-300 ease-in-out"
           />
           <div>
             <h3
@@ -203,7 +203,7 @@
           <img
             src="/img/raposinha.png"
             alt="Ícone Raposinha"
-            class="h-14 w-14 shrink-0 object-contain transition-all duration-300 ease-in-out hover:scale-110 hover:drop-shadow-[3px_3px_0px_#351d14]"
+            class="h-14 w-14 shrink-0 object-contain transition-all duration-300 ease-in-out "
           />
           <div>
             <h3
@@ -225,7 +225,7 @@
         <!-- Coluna esquerda (texto limpo sem caixa de fundo, igual à referência) -->
         <div class="flex flex-1 flex-col justify-center text-left lg:pr-6">
           <span
-            class="mb-2 text-xs font-bold tracking-widest text-button1 uppercase md:text-sm"
+            class="correntezasuave mb-2 text-xs font-bold tracking-widest text-button1 uppercase md:text-sm"
           >
             Nossa História • Café Especial
           </span>
@@ -280,7 +280,7 @@
         <!-- Coluna direita (imagem) -->
         <div class="flex-1">
           <img
-            src="/img/image7.png"
+            src="/img/barista1.png "
             alt="Barista preparando café na Raposa&Grão"
             class="h-full max-h-[560px] w-full rounded-2xl object-cover shadow-lg"
           />
@@ -547,142 +547,233 @@
     <!-- SEÇÃO PRODUTOS -->
     <section
       id="produtos"
-      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 py-[60px]"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-6 py-16 md:px-12"
     >
-      <div class="mb-10 w-full text-center">
-        <h2 class="mb-1 font-serif text-[2.5rem] font-bold text-titulo1">
+      <!-- Cabeçalho da Seção -->
+      <div class="mb-8 flex w-full flex-col items-center text-center">
+        <span
+          class="mb-2 text-xs font-bold tracking-[0.15em] text-[#C86D44] uppercase"
+        >
+          NOSSA SELEÇÃO DE GRÃOS • 100% ARÁBICA
+        </span>
+        <h2
+          class="mb-3 font-serif text-3xl font-bold text-titulo1 sm:text-4xl md:text-[2.75rem]"
+        >
           Cafés que aquecem o coração
         </h2>
-        <p class="text-[2rem] text-titulo2">Cafés de altíssima qualidade</p>
+        <p class="max-w-xl text-base text-titulo2 sm:text-lg">
+          Cafés de altíssima qualidade, torrados artesanalmente em pequenos
+          lotes
+        </p>
+
+        <!-- Filtros (Pílulas) -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-2.5">
+          <button
+            type="button"
+            class="cursor-pointer rounded-full bg-[#E6DDD3] px-5 py-2 text-sm font-semibold text-titulo1 transition"
+          >
+            Todos
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded-full border border-[#E5DDD5] bg-white px-5 py-2 text-sm font-medium text-titulo1 transition hover:bg-[#F5EFEA]"
+          >
+            Torra Média
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded-full border border-[#E5DDD5] bg-white px-5 py-2 text-sm font-medium text-titulo1 transition hover:bg-[#F5EFEA]"
+          >
+            Torra Escura
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded-full border border-[#E5DDD5] bg-white px-5 py-2 text-sm font-medium text-titulo1 transition hover:bg-[#F5EFEA]"
+          >
+            Descafeinados
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded-full border border-[#E5DDD5] bg-white px-5 py-2 text-sm font-medium text-titulo1 transition hover:bg-[#F5EFEA]"
+          >
+            Edição Especial
+          </button>
+        </div>
       </div>
 
-      <div class="flex w-full flex-col gap-8 lg:flex-row">
-        <!-- Produto 1 -->
-        <div class="flex flex-1 flex-col items-center lg:mx-6">
+      <!-- Grid de Cards de Produtos -->
+      <div class="grid w-full max-w-6xl grid-cols-1 gap-7 md:grid-cols-3">
+        <!-- Produto 1: Brisa Tranquila -->
+        <div
+          class="flex flex-col rounded-[24px] border border-[#EFE9E1] bg-white p-4 shadow-[0_8px_24px_rgba(62,39,35,0.04)] transition-transform duration-300 hover:-translate-y-1"
+        >
+          <!-- Imagem + Selo -->
           <div
-            class="mb-4 flex h-[340px] w-full items-center justify-center rounded-[20px] border-[5px] border-titulo2 bg-fundo2 p-4"
+            class="relative mb-4 h-[290px] w-full overflow-hidden rounded-[18px] bg-[#E8D8C8]"
           >
+            <span
+              class="absolute top-3 left-3 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-titulo1 shadow-xs backdrop-blur-xs"
+            >
+              Torra Suave • Moído ou Grão
+            </span>
             <img
               src="img/image4.png"
-              alt="café brisa tranquila"
-              class="max-h-full max-w-full object-contain"
+              alt="Café Brisa Tranquila"
+              class="h-full w-full object-cover"
             />
           </div>
-          <div class="text-center">
-            <h3 class="mb-1 font-nunito text-[1.4rem] font-bold text-titulo1">
-              Brisa Tranquila
-            </h3>
-            <span class="text-base font-medium text-titulo2">250g</span>
+
+          <!-- Conteúdo do Card -->
+          <div class="flex flex-1 flex-col px-1">
+            <div class="mb-1.5 flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-titulo1">
+                Brisa Tranquila
+              </h3>
+              <span
+                class="shrink-0 rounded-full bg-[#F5EFEA] px-2.5 py-0.5 text-xs font-semibold text-titulo2"
+              >
+                250g
+              </span>
+            </div>
+
+            <p class="mb-5 text-sm leading-relaxed text-titulo2">
+              Notas florais, cítricas e aroma refrescante com doçura natural.
+            </p>
+
+            <!-- Preço e Avaliação -->
+            <div class="mt-auto mb-4 flex items-center justify-between">
+              <span class="text-lg font-extrabold text-titulo1">R$ 38,90</span>
+              <div class="flex items-center gap-1 text-xs text-titulo2">
+                <i class="bx bxs-star text-sm text-[#E5A93B]"></i>
+                <strong class="font-bold text-titulo1">4.9</strong>
+                <span>(84 avaliações)</span>
+              </div>
+            </div>
+
+            <!-- Botão -->
+            <button
+              type="button"
+              class="flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-button1 py-3 text-sm font-semibold text-white transition-colors duration-300 hover:bg-button2"
+            >
+              <i class="bx bx-cart text-lg"></i>
+              <span>Adicionar ao carrinho</span>
+            </button>
           </div>
         </div>
 
-        <!-- Produto 2 -->
-        <div class="flex flex-1 flex-col items-center lg:mx-6">
+        <!-- Produto 2: Sonhos Tranquilos -->
+        <div
+          class="flex flex-col rounded-[24px] border border-[#EFE9E1] bg-white p-4 shadow-[0_8px_24px_rgba(62,39,35,0.04)] transition-transform duration-300 hover:-translate-y-1"
+        >
+          <!-- Imagem + Selo -->
           <div
-            class="mb-4 flex h-[340px] w-full items-center justify-center rounded-[20px] border-[5px] border-titulo2 bg-fundo2 p-4"
+            class="relative mb-4 h-[290px] w-full overflow-hidden rounded-[18px] bg-[#E8D8C8]"
           >
+            <span
+              class="absolute top-3 left-3 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-titulo1 shadow-xs backdrop-blur-xs"
+            >
+              Mais Vendido • Torra Média
+            </span>
             <img
               src="img/image5.png"
-              alt="café sonhos tranquilos"
-              class="max-h-full max-w-full object-contain"
+              alt="Café Sonhos Tranquilos"
+              class="h-full w-full object-cover"
             />
           </div>
-          <div class="text-center">
-            <h3 class="mb-1 font-nunito text-[1.4rem] font-bold text-titulo1">
-              Sonhos Tranquilos
-            </h3>
-            <span class="text-base font-medium text-titulo2">250g</span>
+
+          <!-- Conteúdo do Card -->
+          <div class="flex flex-1 flex-col px-1">
+            <div class="mb-1.5 flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-titulo1">
+                Sonhos Tranquilos
+              </h3>
+              <span
+                class="shrink-0 rounded-full bg-[#F5EFEA] px-2.5 py-0.5 text-xs font-semibold text-titulo2"
+              >
+                250g
+              </span>
+            </div>
+
+            <p class="mb-5 text-sm leading-relaxed text-titulo2">
+              Notas de chocolate belga, amêndoas e finalização aveludada.
+            </p>
+
+            <!-- Preço e Avaliação -->
+            <div class="mt-auto mb-4 flex items-center justify-between">
+              <span class="text-lg font-extrabold text-titulo1">R$ 42,00</span>
+              <div class="flex items-center gap-1 text-xs text-titulo2">
+                <i class="bx bxs-star text-sm text-[#E5A93B]"></i>
+                <strong class="font-bold text-titulo1">5.0</strong>
+                <span>(120 avaliações)</span>
+              </div>
+            </div>
+
+            <!-- Botão -->
+            <button
+              type="button"
+              class="flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-button1 py-3 text-sm font-semibold text-white transition-colors duration-300 hover:bg-button2"
+            >
+              <i class="bx bx-shopping-bag text-lg"></i>
+              <span>Adicionar ao carrinho</span>
+            </button>
           </div>
         </div>
 
-        <!-- Produto 3 -->
-        <div class="flex flex-1 flex-col items-center lg:mx-6">
+        <!-- Produto 3: Sombra da Manhã -->
+        <div
+          class="flex flex-col rounded-[24px] border border-[#EFE9E1] bg-white p-4 shadow-[0_8px_24px_rgba(62,39,35,0.04)] transition-transform duration-300 hover:-translate-y-1"
+        >
+          <!-- Imagem + Selo -->
           <div
-            class="mb-4 flex h-[340px] w-full items-center justify-center rounded-[20px] border-[5px] border-titulo2 bg-fundo2 p-4"
+            class="relative mb-4 h-[290px] w-full overflow-hidden rounded-[18px] bg-[#E8D8C8]"
           >
+            <span
+              class="absolute top-3 left-3 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-titulo1 shadow-xs backdrop-blur-xs"
+            >
+              Edição Limitada • Torra Encorpada
+            </span>
             <img
               src="img/image6.png"
-              alt="café sombra da manhã"
-              class="max-h-full max-w-full object-contain"
+              alt="Café Sombra da Manhã"
+              class="h-full w-full object-cover"
             />
           </div>
-          <div class="text-center">
-            <h3 class="mb-1 font-nunito text-[1.4rem] font-bold text-titulo1">
-              Sombra da Manhã
-            </h3>
-            <span class="text-base font-medium text-titulo2">250g</span>
-          </div>
-        </div>
-      </div>
 
-      <!-- Bloco inferior: Comunidade -->
-      <div
-        class="mt-12 flex w-full flex-row flex-wrap gap-5 rounded-[25px] bg-fundo2 p-8"
-      >
-        <div class="mb-4 w-full text-left text-titulo1">
-          <h2 class="text-[2rem] font-black text-titulo1">
-            Conheça nossa comunidade
-          </h2>
-          <p class="text-[1.7rem] font-light text-titulo2">Eventos e posts</p>
-        </div>
-
-        <div
-          class="flex min-w-[240px] flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo3 p-5"
-        >
-          <img
-            src="img/fdcafe1.png"
-            alt="raposinha2"
-            class="h-[90px] w-[90px] shrink-0 rounded-[35px] object-cover"
-          />
-          <div class="min-w-0 flex-1 text-left">
-            <p
-              class="m-0 break-words text-2xl leading-[1.3] font-black text-titulo1"
-            >
-              <strong>Novo café especial!</strong><br />
-              <span class="text-[1.1rem] font-semibold opacity-80"
-                >prove o novo café especial</span
+          <!-- Conteúdo do Card -->
+          <div class="flex flex-1 flex-col px-1">
+            <div class="mb-1.5 flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-titulo1">
+                Sombra da Manhã
+              </h3>
+              <span
+                class="shrink-0 rounded-full bg-[#F5EFEA] px-2.5 py-0.5 text-xs font-semibold text-titulo2"
               >
-            </p>
-          </div>
-        </div>
+                250g
+              </span>
+            </div>
 
-        <div
-          class="flex min-w-[240px] flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo3 p-5"
-        >
-          <img
-            src="img/pepo1.jpg"
-            alt="raposinha2"
-            class="h-[90px] w-[90px] shrink-0 rounded-[35px] object-cover"
-          />
-          <div class="min-w-0 flex-1 text-left">
-            <p
-              class="m-0 break-words text-2xl leading-[1.3] font-black text-titulo1"
-            >
-              <strong>Novo café especial!</strong><br />
-              <span class="text-[1.1rem] font-semibold opacity-80"
-                >prove o novo café especial</span
-              >
+            <p class="mb-5 text-sm leading-relaxed text-titulo2">
+              Corpo marcante, notas de caramelo tostado e especiarias doces.
             </p>
-          </div>
-        </div>
 
-        <div
-          class="flex min-w-[240px] flex-1 items-center gap-4 overflow-hidden rounded-xl bg-fundo3 p-5"
-        >
-          <img
-            src="img/pepo2.png"
-            alt="raposinha2"
-            class="h-[90px] w-[90px] shrink-0 rounded-[35px] object-cover"
-          />
-          <div class="min-w-0 flex-1 text-left">
-            <p
-              class="m-0 break-words text-2xl leading-[1.3] font-black text-titulo1"
+            <!-- Preço e Avaliação -->
+            <div class="mt-auto mb-4 flex items-center justify-between">
+              <span class="text-lg font-extrabold text-titulo1">R$ 39,50</span>
+              <div class="flex items-center gap-1 text-xs text-titulo2">
+                <i class="bx bxs-star text-sm text-[#E5A93B]"></i>
+                <strong class="font-bold text-titulo1">4.8</strong>
+                <span>(67 avaliações)</span>
+              </div>
+            </div>
+
+            <!-- Botão -->
+            <button
+              type="button"
+              class="flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-button1 py-3 text-sm font-semibold text-white transition-colors duration-300 hover:bg-button2"
             >
-              <strong>Novo café especial!</strong><br />
-              <span class="text-[1.1rem] font-semibold opacity-80"
-                >prove o novo café especial</span
-              >
-            </p>
+              <i class="bx bx-shopping-bag text-lg"></i>
+              <span>Adicionar ao carrinho</span>
+            </button>
           </div>
         </div>
       </div>
@@ -691,135 +782,199 @@
     <!-- SEÇÃO SERVIÇOS -->
     <section
       id="servicos"
-      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 pt-10 pb-20"
+      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-6 py-16 md:px-12"
     >
-      <!-- Bloco superior: Newsletter -->
-      <div
-        class="mb-16 w-full rounded-[25px] bg-[linear-gradient(90deg,#603813_0%,#b8733359_45%,rgba(96,56,19,0.13)_100%),url('/img/image8.png')] bg-cover bg-right bg-no-repeat px-8 py-12 shadow-[0_10px_30px_rgba(0,0,0,0.05)] md:px-[60px] md:py-[50px]"
-      >
-        <div class="max-w-[600px] text-left">
-          <h2
-            class="mb-6 font-nunito text-3xl leading-[1.2] font-bold text-white md:text-[2.3rem]"
-          >
-            Assine para receber nossos<br />Abraços e Ofertas especiais
-          </h2>
-
-          <div
-            class="mb-4 flex w-full max-w-[500px] flex-col gap-4 sm:flex-row"
-          >
-            <input
-              type="email"
-              placeholder="Entre com seu Email"
-              class="flex-1 rounded-[30px] border-none bg-white px-8 py-5 text-base outline-none placeholder:text-[0.95rem] placeholder:italic placeholder:text-[#888888]"
-            />
-            <button
-              type="submit"
-              class="cursor-pointer rounded-[30px] border-none bg-button1 px-10 py-4 text-base font-bold text-white transition-colors duration-300 hover:bg-button2"
+      <div class="w-full max-w-6xl">
+        <!-- Bloco Superior: Comunidade & Histórias -->
+        <div class="mb-14">
+          <div class="mb-8 text-left">
+            <span
+              class="mb-2 block text-xs font-bold tracking-[0.15em] text-titulo2 uppercase"
             >
-              se inscreva
-            </button>
+              COMUNIDADE &amp; HISTÓRIAS • FIQUE POR DENTRO
+            </span>
+            <h2
+              class="mb-2 font-serif text-3xl font-bold text-titulo1 sm:text-4xl md:text-[2.6rem]"
+            >
+              Conheça nossa comunidade
+            </h2>
+            <p class="text-base text-titulo2 sm:text-lg">
+              Eventos, posts, oficinas e o dia a dia da nossa toca
+            </p>
           </div>
 
-          <p
-            class="m-0 font-serif text-[1.2rem] italic tracking-[0.5px] text-[#f5e6d3]"
-          >
-            Fique por dentro de todas as novidades!
-          </p>
+          <!-- Grid de 3 Cards de Blog/Eventos -->
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <!-- Card 1: Lançamento -->
+            <article
+              class="group flex flex-col overflow-hidden rounded-[22px] border border-[#EFE9E1] bg-white shadow-[0_8px_24px_rgba(62,39,35,0.04)] transition-transform duration-300 hover:-translate-y-1"
+            >
+              <div
+                class="relative h-[200px] w-full overflow-hidden bg-[#E8D8C8]"
+              >
+                <span
+                  class="absolute top-3.5 left-3.5 z-10 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold tracking-wider text-titulo1 uppercase shadow-xs backdrop-blur-xs"
+                >
+                  <i class="bx bx-coffee text-sm text-[#C86D44]"></i>
+                  LANÇAMENTO
+                </span>
+                <img
+                  src="img/fdcafe1.png"
+                  alt="Café Especial de Origem"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="mb-2 font-serif text-xl font-bold text-titulo1">
+                  Café Especial de Origem
+                </h3>
+                <p class="mb-5 text-sm leading-relaxed text-titulo2">
+                  Provando o novo Microlote Cerrado Mineiro, notas frutadas e
+                  florais.
+                </p>
+                <a
+                  href="#"
+                  class="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-[#C86D44] transition-colors hover:text-titulo1"
+                >
+                  <span>Ler artigo</span>
+                  <i
+                    class="bx bx-right-arrow-alt text-lg transition-transform group-hover:translate-x-1"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 2: Evento -->
+            <article
+              class="group flex flex-col overflow-hidden rounded-[22px] border border-[#EFE9E1] bg-white shadow-[0_8px_24px_rgba(62,39,35,0.04)] transition-transform duration-300 hover:-translate-y-1"
+            >
+              <div
+                class="relative h-[200px] w-full overflow-hidden bg-[#E8D8C8]"
+              >
+                <span
+                  class="absolute top-3.5 left-3.5 z-10 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold tracking-wider text-titulo1 uppercase shadow-xs backdrop-blur-xs"
+                >
+                  <i class="bx bx-calendar text-sm text-[#C86D44]"></i>
+                  EVENTO
+                </span>
+                <img
+                  src="img/pepo1.jpg"
+                  alt="Workshop de Degustação"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="mb-2 font-serif text-xl font-bold text-titulo1">
+                  Workshop de Degustação
+                </h3>
+                <p class="mb-5 text-sm leading-relaxed text-titulo2">
+                  Como identificar notas sensoriais no café coado em casa.
+                </p>
+                <a
+                  href="#"
+                  class="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-[#C86D44] transition-colors hover:text-titulo1"
+                >
+                  <span>Inscrever-se</span>
+                  <i
+                    class="bx bx-right-arrow-alt text-lg transition-transform group-hover:translate-x-1"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 3: Conversa -->
+            <article
+              class="group flex flex-col overflow-hidden rounded-[22px] border border-[#EFE9E1] bg-white shadow-[0_8px_24px_rgba(62,39,35,0.04)] transition-transform duration-300 hover:-translate-y-1"
+            >
+              <div
+                class="relative h-[200px] w-full overflow-hidden bg-[#E8D8C8]"
+              >
+                <span
+                  class="absolute top-3.5 left-3.5 z-10 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold tracking-wider text-titulo1 uppercase shadow-xs backdrop-blur-xs"
+                >
+                  <i
+                    class="bx bx-message-rounded-dots text-sm text-[#C86D44]"
+                  ></i>
+                  CONVERSA
+                </span>
+                <img
+                  src="img/pepo2.png"
+                  alt="O Segredo da Torra"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="mb-2 font-serif text-xl font-bold text-titulo1">
+                  O Segredo da Torra
+                </h3>
+                <p class="mb-5 text-sm leading-relaxed text-titulo2">
+                  Entenda o processo artesanal por trás dos nossos grãos.
+                </p>
+                <a
+                  href="#"
+                  class="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-[#C86D44] transition-colors hover:text-titulo1"
+                >
+                  <span>Ler artigo</span>
+                  <i
+                    class="bx bx-right-arrow-alt text-lg transition-transform group-hover:translate-x-1"
+                  ></i>
+                </a>
+              </div>
+            </article>
+          </div>
         </div>
-      </div>
 
-      <!-- Bloco inferior: Testemunhos -->
-      <div class="w-full rounded-[25px] bg-fundo2 p-8 md:p-10">
-        <div class="mb-14 w-full text-left">
-          <h2 class="mb-1 text-[2.5rem] font-bold text-titulo1">
-            Nossos reviews
-          </h2>
-          <p class="text-base text-titulo2">Clientes de todo País</p>
-        </div>
-
-        <div class="flex w-full flex-col gap-6 md:flex-row">
-          <!-- Depoimento 1 -->
-          <div class="flex flex-1 flex-col items-center">
-            <div
-              class="relative mb-5 flex w-full flex-col items-center justify-center rounded-2xl bg-white px-5 py-8"
+        <!-- Bloco Inferior: Newsletter Exclusiva -->
+        <div
+          class="w-full overflow-hidden rounded-[26px] bg-[linear-gradient(90deg,#3D2414_0%,#5C3820_52%,rgba(92,56,32,0.18)_100%),url('/img/image8.png')] bg-cover bg-right bg-no-repeat px-7 py-10 shadow-[0_14px_34px_rgba(61,36,20,0.12)] sm:px-12 sm:py-12"
+        >
+          <div class="max-w-[540px] text-left">
+            <span
+              class="mb-2.5 block text-xs font-bold tracking-[0.15em] text-[#E6B89C] uppercase"
             >
-              <div
-                class="mb-4 h-[75px] w-[75px] shrink-0 overflow-hidden rounded-full bg-[#ccc] shadow-[0_4px_10px_rgba(0,0,0,0.1)]"
-              >
-                <img
-                  src="img/profilepic1.png"
-                  alt="cliente"
-                  class="h-full w-full object-cover"
+              NEWSLETTER EXCLUSIVA
+            </span>
+            <h2
+              class="mb-3 font-serif text-2xl leading-[1.2] font-bold text-white sm:text-3xl md:text-[2.25rem]"
+            >
+              Assine para receber nossos<br />Abraços e Ofertas especiais
+            </h2>
+            <p class="mb-6 text-sm text-[#F5E6D3]/90 sm:text-base">
+              Fique por dentro de todas as novidades, eventos e descontos
+              exclusivos!
+            </p>
+
+            <!-- Formulário Inline -->
+            <form
+              class="mb-3.5 flex w-full flex-col gap-3 sm:flex-row sm:items-center"
+            >
+              <div class="relative flex-1">
+                <i
+                  class="bx bx-envelope pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-lg text-[#8C7A6B]"
+                ></i>
+                <input
+                  type="email"
+                  placeholder="Seu melhor e-mail..."
+                  required
+                  class="w-full rounded-xl border-none bg-white py-3.5 pr-4 pl-11 text-sm text-titulo1 outline-none placeholder:text-[#8C7A6B] focus:ring-2 focus:ring-[#C86D44]"
                 />
               </div>
-              <blockquote
-                class="m-0 mb-5 text-center text-[1.1rem] font-semibold text-[#111111]"
+              <button
+                type="submit"
+                class="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-button1 px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-button2"
               >
-                "O café que faltava no meu dia"
-              </blockquote>
-              <div class="flex gap-2">
-                <span class="h-2 w-2 rounded-full bg-[#603813]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
-              </div>
-            </div>
-            <h3 class="m-0 text-[1.3rem] font-bold text-black">pipi popo</h3>
-          </div>
+                <span>Inscrever-se</span>
+                <i class="bx bx-right-arrow-alt text-lg"></i>
+              </button>
+            </form>
 
-          <!-- Depoimento 2 -->
-          <div class="flex flex-1 flex-col items-center">
-            <div
-              class="relative mb-5 flex w-full flex-col items-center justify-center rounded-2xl bg-white px-5 py-8"
-            >
-              <div
-                class="mb-4 h-[75px] w-[75px] shrink-0 overflow-hidden rounded-full bg-[#ccc] shadow-[0_4px_10px_rgba(0,0,0,0.1)]"
-              >
-                <img
-                  src="img/profilepic1.png"
-                  alt="cliente"
-                  class="h-full w-full object-cover"
-                />
-              </div>
-              <blockquote
-                class="m-0 mb-5 text-center text-[1.1rem] font-semibold text-[#111111]"
-              >
-                "O café que faltava no meu dia"
-              </blockquote>
-              <div class="flex gap-2">
-                <span class="h-2 w-2 rounded-full bg-[#603813]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
-              </div>
-            </div>
-            <h3 class="m-0 text-[1.3rem] font-bold text-black">pipi popo</h3>
-          </div>
-
-          <!-- Depoimento 3 -->
-          <div class="flex flex-1 flex-col items-center">
-            <div
-              class="relative mb-5 flex w-full flex-col items-center justify-center rounded-2xl bg-white px-5 py-8"
-            >
-              <div
-                class="mb-4 h-[75px] w-[75px] shrink-0 overflow-hidden rounded-full bg-[#ccc] shadow-[0_4px_10px_rgba(0,0,0,0.1)]"
-              >
-                <img
-                  src="img/profilepic1.png"
-                  alt="cliente"
-                  class="h-full w-full object-cover"
-                />
-              </div>
-              <blockquote
-                class="m-0 mb-5 text-center text-[1.1rem] font-semibold text-[#111111]"
-              >
-                "O café que faltava no meu dia"
-              </blockquote>
-              <div class="flex gap-2">
-                <span class="h-2 w-2 rounded-full bg-[#603813]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d0b8]"></span>
-              </div>
-            </div>
-            <h3 class="m-0 text-[1.3rem] font-bold text-black">pipi popo</h3>
+            <p class="flex items-center gap-1.5 text-xs text-[#E5D5C5]/80">
+              <i class="bx bx-check text-base text-[#E6B89C]"></i>
+              <span>Respeitamos sua privacidade. Cancele quando quiser.</span>
+            </p>
           </div>
         </div>
       </div>
@@ -827,324 +982,528 @@
 
     <!-- SEÇÃO BLOG / KIT PERSONALIZADO -->
     <section
-      id="blog"
-      class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-8 py-[60px]"
-    >
-      <div
-        class="grid w-full grid-cols-1 items-stretch gap-12 lg:grid-cols-[1.1fr_0.9fr]"
+   
+  id="blog"
+  class="secao-padrao mx-auto flex min-h-screen w-full max-w-[1600px] flex-col items-center justify-center bg-fundo1 px-6 py-16 md:px-12"
+>
+  <div
+    class="grid w-full max-w-6xl grid-cols-1 items-stretch gap-10 lg:grid-cols-[1.05fr_0.95fr]"
+  >
+    <!-- Coluna da Esquerda -->
+    <div class="flex h-full flex-col text-left">
+      <span
+        class="mb-2 text-xs font-bold tracking-[0.15em] text-[#C86D44] uppercase"
       >
-        <!-- Coluna da esquerda -->
-        <div class="flex h-full flex-col text-left">
-          <h2
-            class="mb-1 font-nunito text-[2.8rem] leading-[1.2] font-bold text-titulo1"
-          >
-            Leve o aconchego para casa
-          </h2>
-          <span class="mb-5 block text-[1.9rem] text-titulo2">
-            Faça seu pedido & acesse
-          </span>
-          <p class="mb-8 text-[1.2rem] leading-relaxed font-bold text-titulo1">
-            Escolha seus itens favoritos para criar um presente único, que conta
-            histórias, une pessoas e traz mais aconchego para a rotina.
-          </p>
+        MONTE SEU PRESENTE • EDIÇÃO EXCLUSIVA
+      </span>
 
-          <div
-            class="relative min-h-[280px] w-full flex-1 overflow-hidden rounded-[20px]"
-          >
-            <img
-              src="img/image2.png"
-              alt="Kit Raposa e grão"
-              class="absolute inset-0 h-full w-full rounded-[20px] object-cover"
-            />
+      <h2
+        class="mb-2 font-serif text-3xl leading-[1.15] font-bold text-titulo1 sm:text-4xl md:text-[2.75rem]"
+      >
+        Leve o aconchego para casa
+      </h2>
+
+      <span class="mb-4 block text-lg font-medium text-titulo2 sm:text-xl">
+        Faça seu pedido &amp; monte seu kit
+      </span>
+
+      <p class="mb-7 max-w-lg text-sm leading-relaxed text-titulo2 sm:text-base">
+        Escolha seus itens favoritos para criar um presente único, que conta
+        histórias, une pessoas e traz mais aconchego para a rotina.
+      </p>
+
+      <!-- Container da Imagem com Selos Flutuantes -->
+      <div
+        class="relative min-h-[300px] w-full flex-1 overflow-hidden rounded-[22px] bg-[#E8D8C8] shadow-[0_10px_28px_rgba(62,39,35,0.06)]"
+      >
+        <!-- Selo Esquerdo -->
+        <span
+          class="absolute top-4 left-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-titulo1 shadow-xs backdrop-blur-xs"
+        >
+          <i class="bx bx-check text-sm text-[#C86D44]"></i>
+          Curadoria Artesanal
+        </span>
+
+        <!-- Selo Direito -->
+        <span
+          class="absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-titulo1 shadow-xs backdrop-blur-xs"
+        >
+          <i class="bx bx-check text-sm text-[#C86D44]"></i>
+          Embalagem Sustentável
+        </span>
+
+        <img
+          src="img/image2.png"
+          alt="Kit Raposa e Grão"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+      </div>
+    </div>
+
+    <!-- Coluna da Direita: Card do Formulário -->
+    <div class="h-full">
+      <div
+        class="flex h-full w-full flex-col rounded-[26px] border border-[#EFE9E1] bg-white p-6 shadow-[0_12px_32px_rgba(62,39,35,0.05)] sm:p-8"
+      >
+        <h3
+          class="mb-6 text-left font-serif text-2xl leading-[1.2] font-bold text-titulo1 sm:text-[1.75rem]"
+        >
+          Personalize seu kit de presentes perfeito
+        </h3>
+
+        <form class="flex flex-1 flex-col gap-5">
+          <!-- Passo 1: Escolha o café -->
+          <div class="flex flex-col gap-2 text-left">
+            <label class="text-sm font-bold text-titulo1">
+              1. Escolha o café
+            </label>
+            <div class="relative w-full">
+              <i
+                class="bx bx-coffee pointer-events-none absolute top-1/2 left-3.5 -translate-y-1/2 text-lg text-[#C86D44]"
+              ></i>
+              <select
+                name="grao"
+                class="w-full cursor-pointer appearance-none rounded-xl border border-[#E5DDD5] bg-white py-3 pr-10 pl-10 text-sm text-titulo1 transition outline-none focus:border-[#C86D44]"
+              >
+                <option value="">
+                  Selecione o grão (ex: Sonhos Tranquilos - 250g)
+                </option>
+                <option value="sombra-manha">Sombra da Manhã (250g)</option>
+                <option value="abraco-noturno">Abraço Noturno (250g)</option>
+                <option value="floresta-tropical">
+                  Floresta Tropical (250g)
+                </option>
+                <option value="brisa-tranquila">Brisa Tranquila (250g)</option>
+              </select>
+              <i
+                class="bx bx-chevron-down pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 text-xl text-titulo2"
+              ></i>
+            </div>
           </div>
+
+          <!-- Passo 2: Escolha os mimos -->
+          <div class="flex flex-col gap-2.5 text-left">
+            <label class="text-sm font-bold text-titulo1">
+              2. Escolha os mimos (Selecione quantos desejar)
+            </label>
+
+            <div class="flex flex-col gap-2.5">
+              <!-- Mimo 1 -->
+              <label
+                class="flex cursor-pointer items-center justify-between rounded-xl border border-[#C86D44]/60 bg-[#FDF8F4] px-3.5 py-2.5 transition hover:border-[#C86D44] has-[:not(:checked)]:border-[#E5DDD5] has-[:not(:checked)]:bg-white"
+              >
+                <div class="flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    name="mimo"
+                    value="caneca"
+                    checked
+                    class="h-4 w-4 cursor-pointer rounded accent-button1"
+                  />
+                  <i class="bx bx-coffee-togo text-lg text-[#C86D44]"></i>
+                  <span class="text-sm font-medium text-titulo1">
+                    Caneca de Cerâmica Raposa
+                  </span>
+                </div>
+                <span class="text-sm font-semibold text-titulo2">+ R$ 32,00</span>
+              </label>
+
+              <!-- Mimo 2 -->
+              <label
+                class="flex cursor-pointer items-center justify-between rounded-xl border border-[#C86D44]/60 bg-[#FDF8F4] px-3.5 py-2.5 transition hover:border-[#C86D44] has-[:not(:checked)]:border-[#E5DDD5] has-[:not(:checked)]:bg-white"
+              >
+                <div class="flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    name="mimo"
+                    value="ecobag"
+                    checked
+                    class="h-4 w-4 cursor-pointer rounded accent-button1"
+                  />
+                  <i class="bx bx-shopping-bag text-lg text-[#C86D44]"></i>
+                  <span class="text-sm font-medium text-titulo1">
+                    Ecobag de Algodão Cru
+                  </span>
+                </div>
+                <span class="text-sm font-semibold text-titulo2">+ R$ 28,00</span>
+              </label>
+
+              <!-- Mimo 3 -->
+              <label
+                class="flex cursor-pointer items-center justify-between rounded-xl border border-[#C86D44]/60 bg-[#FDF8F4] px-3.5 py-2.5 transition hover:border-[#C86D44] has-[:not(:checked)]:border-[#E5DDD5] has-[:not(:checked)]:bg-white"
+              >
+                <div class="flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    name="mimo"
+                    value="adesivos"
+                    class="h-4 w-4 cursor-pointer rounded accent-button1"
+                  />
+                  <i class="bx bx-sticker text-lg text-[#C86D44]"></i>
+                  <span class="text-sm font-medium text-titulo1">
+                    Cartela de Adesivos Ilustrados
+                  </span>
+                </div>
+                <span class="text-sm font-semibold text-titulo2">+ R$ 12,00</span>
+              </label>
+
+              <!-- Mimo 4 -->
+              <label
+                class="flex cursor-pointer items-center justify-between rounded-xl border border-[#C86D44]/60 bg-[#FDF8F4] px-3.5 py-2.5 transition hover:border-[#C86D44] has-[:not(:checked)]:border-[#E5DDD5] has-[:not(:checked)]:bg-white"
+              >
+                <div class="flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    name="mimo"
+                    value="camiseta"
+                    class="h-4 w-4 cursor-pointer rounded accent-button1"
+                  />
+                  <i class="bx bx-closet text-lg text-[#C86D44]"></i>
+                  <span class="text-sm font-medium text-titulo1">
+                    Camiseta Algodão Orgânico
+                  </span>
+                </div>
+                <span class="text-sm font-semibold text-titulo2">+ R$ 69,00</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Passo 3: Escolha a embalagem -->
+          <div class="flex flex-col gap-2 text-left">
+            <label class="text-sm font-bold text-titulo1">
+              3. Escolha a embalagem
+            </label>
+            <div class="relative w-full">
+              <i
+                class="bx bx-gift pointer-events-none absolute top-1/2 left-3.5 -translate-y-1/2 text-lg text-[#C86D44]"
+              ></i>
+              <select
+                name="embalagem"
+                class="w-full cursor-pointer appearance-none rounded-xl border border-[#E5DDD5] bg-white py-3 pr-10 pl-10 text-sm text-titulo1 transition outline-none focus:border-[#C86D44]"
+              >
+                <option value="caixa-kraft">
+                  Caixa Presente de Papel Kraft com Fita de Cetim
+                </option>
+                <option value="caixa-madeira">
+                  Caixa de Madeira Artesanal
+                </option>
+                <option value="sacola-cozy">Sacola Kraft Cozy</option>
+              </select>
+              <i
+                class="bx bx-chevron-down pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 text-xl text-titulo2"
+              ></i>
+            </div>
+          </div>
+    </section>
+
+
+    <!-- FOOTER / CONTATO -->
+    <footer class="w-full bg-[#2B180E] text-[#E6DDD3]">
+  <section
+    id="contato"
+    class="mx-auto max-w-[1600px] px-6 pt-16 pb-10 font-sans md:px-12"
+  >
+    <!-- Grid Principal de 4 Colunas -->
+    <div
+      class="mx-auto grid max-w-6xl grid-cols-1 gap-10 text-left sm:grid-cols-2 lg:grid-cols-[1.35fr_0.85fr_0.95fr_1.15fr]"
+    >
+      <!-- Coluna 1: Marca, Descrição, Contato e Redes Sociais -->
+      <div class="flex flex-col">
+        <!-- Logo + Nome -->
+        <div class="mb-5 flex items-center gap-3">
+          <img
+            src="/img/logo2.png"
+            alt="Logo Raposa & Grão"
+            class="h-12 w-12 shrink-0 object-contain"
+          />
+          <h2
+            class="m-0 font-serif text-[1.75rem] leading-[1.08] font-bold text-[#FDF5EB]"
+          >
+            Raposa<br />&amp; Grão
+          </h2>
         </div>
 
-        <!-- Coluna da direita: Formulário -->
-        <div class="h-full">
-          <div
-            class="h-full w-full rounded-[24px] border-2 border-titulo1 bg-transparent p-8 md:p-9"
-          >
-            <h3
-              class="mt-0 mb-6 text-left font-nunito text-[2rem] leading-[1.2] font-bold text-titulo1"
+        <!-- Descrição -->
+        <p class="mb-6 max-w-[290px] text-sm leading-relaxed text-[#D2C2B2]">
+          Café especial, torra semanal artesanal e afeto em cada grão. Um
+          verdadeiro refúgio para os apaixonados por café.
+        </p>
+
+        <!-- Lista de Contato com Ícones -->
+        <ul class="mb-6 space-y-2.5 text-sm text-[#E6DDD3]">
+          <li class="flex items-center gap-2.5">
+            <i class="bx bx-phone text-base text-[#C86D44]"></i>
+            <span>(11) 98765-4321</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <i class="bx bx-map mt-0.5 text-base text-[#C86D44]"></i>
+            <span>Alameda dos Cafés, 1024 • São Paulo, SP</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <i class="bx bx-envelope text-base text-[#C86D44]"></i>
+            <a
+              href="mailto:contato@raposaegrao.com.br"
+              class="transition-colors hover:text-white"
             >
-              Personalize seu kit de presentes perfeito
-            </h3>
+              contato@raposaegrao.com.br
+            </a>
+          </li>
+        </ul>
 
-            <form class="flex flex-col gap-5">
-              <!-- Campo 1: Grão -->
-              <div class="flex flex-col gap-2 text-left">
-                <label class="text-base font-bold text-titulo1"
-                  >Escolha grão</label
-                >
-                <div class="relative w-full">
-                  <select
-                    name="grao"
-                    class="w-full cursor-pointer appearance-none rounded-[20px] border-2 border-titulo1 bg-transparent py-3 pr-10 pl-5 text-base text-titulo1 outline-none"
-                  >
-                    <option value="">Selecione o grão</option>
-                    <option value="sombra-manha">Sombra da Manhã (250g)</option>
-                    <option value="abraco-noturno">
-                      Abraço Noturno (250g)
-                    </option>
-                    <option value="floresta-tropical">
-                      Floresta Tropical (250g)
-                    </option>
-                    <option value="brisa-tranquila">
-                      Brisa Tranquila (250g)
-                    </option>
-                  </select>
-                  <i
-                    class="bx bx-chevron-down bx-sm pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-[1.4rem] text-titulo1"
-                  ></i>
-                </div>
-              </div>
+        <!-- Ícones Sociais -->
+        <div class="flex items-center gap-4 text-xl text-[#D2C2B2]">
+          <a
+            href="#"
+            aria-label="Instagram"
+            class="transition-colors hover:text-[#C86D44]"
+          >
+            <i class="bx bxl-instagram"></i>
+          </a>
+          <a
+            href="#"
+            aria-label="Facebook"
+            class="transition-colors hover:text-[#C86D44]"
+          >
+            <i class="bx bxl-facebook-circle"></i>
+          </a>
+          <a
+            href="#"
+            aria-label="YouTube"
+            class="transition-colors hover:text-[#C86D44]"
+          >
+            <i class="bx bxl-youtube"></i>
+          </a>
+          <a
+            href="#"
+            aria-label="WhatsApp"
+            class="transition-colors hover:text-[#C86D44]"
+          >
+            <i class="bx bxl-whatsapp"></i>
+          </a>
+        </div>
+      </div>
 
-              <!-- Campo 2: Escolha Mimo -->
-              <div class="flex flex-col gap-2 text-left">
-                <label class="text-base font-bold text-titulo1"
-                  >Escolha Mimo</label
-                >
-                <div
-                  class="flex w-full flex-col gap-3 rounded-xl border-2 border-titulo1 px-5 py-4"
-                >
-                  <label
-                    class="flex cursor-pointer items-center gap-2.5 text-base text-cafe-torrado"
-                  >
-                    <input
-                      type="radio"
-                      name="mimo"
-                      value="caneca"
-                      checked
-                      class="accent-button1"
-                    />
-                    Caneca
-                  </label>
-                  <label
-                    class="flex cursor-pointer items-center gap-2.5 text-base text-cafe-torrado"
-                  >
-                    <input
-                      type="radio"
-                      name="mimo"
-                      value="ecobag"
-                      class="accent-button1"
-                    />
-                    Ecobag
-                  </label>
-                  <label
-                    class="flex cursor-pointer items-center gap-2.5 text-base text-cafe-torrado"
-                  >
-                    <input
-                      type="radio"
-                      name="mimo"
-                      value="adesivos"
-                      class="accent-button1"
-                    />
-                    Adesivos
-                  </label>
-                </div>
-              </div>
+      <!-- Coluna 2: Sobre -->
+      <div>
+        <h3
+          class="mt-0 mb-5 flex items-center gap-2 text-xs font-bold tracking-[0.15em] text-[#D88A63] uppercase"
+        >
+          <span class="h-1.5 w-1.5 rounded-full bg-[#C86D44]"></span>
+          SOBRE
+        </h3>
+        <ul class="m-0 list-none space-y-3.5 p-0 text-sm">
+          <li>
+            <a
+              href="#sobre"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Nossa História
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Cafeteria &amp; Espaço
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Clube de Assinatura
+            </a>
+          </li>
+          <li>
+            <a
+              href="#blog"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Kits &amp; Presentes
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Nossos Produtores
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Trabalhe Conosco
+            </a>
+          </li>
+        </ul>
+      </div>
 
-              <!-- Campo 3: Escolha Embalagem -->
-              <div class="flex flex-col gap-2 text-left">
-                <label class="text-base font-bold text-titulo1"
-                  >Escolha embalagem</label
-                >
-                <div class="relative w-full">
-                  <select
-                    name="embalagem"
-                    class="w-full cursor-pointer appearance-none rounded-[20px] border-2 border-titulo1 bg-transparent py-3 pr-10 pl-5 text-base text-titulo1 outline-none"
-                  >
-                    <option value="">Escolha embalagem</option>
-                    <option value="caixa-madeira">
-                      Caixa de madeira artesanal
-                    </option>
-                    <option value="sacola-cozy">Sacola kraft cozy</option>
-                  </select>
-                  <i
-                    class="bx bx-chevron-down bx-sm pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-[1.4rem] text-titulo1"
-                  ></i>
-                </div>
-              </div>
+      <!-- Coluna 3: Serviços & Legal -->
+      <div>
+        <h3
+          class="mt-0 mb-5 flex items-center gap-2 text-xs font-bold tracking-[0.15em] text-[#D88A63] uppercase"
+        >
+          <span class="h-1.5 w-1.5 rounded-full bg-[#C86D44]"></span>
+          SERVIÇOS &amp; LEGAL
+        </h3>
+        <ul class="m-0 list-none space-y-3.5 p-0 text-sm">
+          <li>
+            <a
+              href="#cardapio"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Cardápio Completo
+            </a>
+          </li>
+          <li>
+            <a
+              href="#servicos"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Eventos &amp; Oficinas
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Termos de Uso
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Política de Privacidade
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Política de Cookies
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="text-[#E6DDD3] no-underline transition-colors duration-200 hover:text-white"
+            >
+              Dúvidas Frequentes (FAQ)
+            </a>
+          </li>
+        </ul>
+      </div>
 
-              <button
-                type="submit"
-                class="mt-2.5 w-full cursor-pointer rounded-[30px] border-none bg-button1 p-4 text-[1.1rem] font-bold text-white transition-colors duration-300 hover:bg-button2"
-              >
-                Adicionar Kit ao Carrinho
-              </button>
-            </form>
+      <!-- Coluna 4: Newsletter & Atendimento -->
+      <div class="flex flex-col">
+        <h3
+          class="mt-0 mb-5 flex items-center gap-2 text-xs font-bold tracking-[0.15em] text-[#D88A63] uppercase"
+        >
+          <span class="h-1.5 w-1.5 rounded-full bg-[#C86D44]"></span>
+          NEWSLETTER
+        </h3>
+
+        <p class="mb-4 text-sm leading-relaxed text-[#D2C2B2]">
+          Receba receitas, novidades e ofertas exclusivas.
+        </p>
+
+        <!-- Input Pill com Botão Circular -->
+        <form class="mb-6 flex w-full items-center">
+          <div
+            class="flex w-full items-center rounded-full border border-white/10 bg-[#3B2316] p-1.5 pl-4 transition-colors focus-within:border-[#C86D44]"
+          >
+            <input
+              type="email"
+              placeholder="Seu e-mail..."
+              required
+              class="min-w-0 flex-1 border-none bg-transparent text-sm text-white outline-none placeholder:text-[#9E8A78]"
+            />
+            <button
+              type="submit"
+              aria-label="Inscrever-se"
+              class="flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full bg-button1 text-white transition-colors duration-300 hover:bg-button2"
+            >
+              <i class="bx bx-right-arrow-alt text-lg"></i>
+            </button>
+          </div>
+        </form>
+
+        <!-- Horário e SAC -->
+        <div class="space-y-3 text-sm">
+          <div>
+            <span class="block text-xs text-[#A89482]">Atendimento:</span>
+            <p class="m-0 font-medium text-[#E6DDD3]">Seg a Sáb, das 8h às 20h</p>
+          </div>
+          <div>
+            <span class="block text-xs text-[#A89482]">Suporte &amp; SAC:</span>
+            <p class="m-0 text-lg font-bold tracking-wide text-white">
+              0800 123 4567
+            </p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
 
-    <!-- FOOTER / CONTATO -->
-    <footer class="w-full bg-[#3d2211] py-10">
-      <section
-        id="contato"
-        class="mx-auto max-w-[1600px] bg-[#3d2211] px-8 pt-12 pb-8 font-sans text-fundo1"
-      >
+    <!-- Linha Divisória -->
+    <hr
+      class="mx-auto mt-12 mb-7 max-w-6xl border-0 border-t border-white/10"
+    />
+
+    <!-- Rodapé Inferior -->
+    <div
+      class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 text-xs text-[#9E8A78] md:flex-row"
+    >
+      <!-- Esquerda: Copyright e CNPJ -->
+      <div class="text-center md:text-left">
+        <p class="m-0">
+          &copy; 2026 Raposa &amp; Grão. Todos os direitos reservados.
+        </p>
+        <p class="m-0 mt-0.5 text-[11px] opacity-80">
+          CNPJ: 12.345.678/0001-90
+        </p>
+      </div>
+
+      <!-- Centro: Mensagem -->
+      <p class="m-0 text-center text-[#B5A290]">
+        Desenvolvido com carinho para amantes de café
+      </p>
+
+      <!-- Direita: Formas de Pagamento e @ -->
+      <div class="flex flex-col items-center gap-1.5 md:items-end">
         <div
-          class="flex flex-col items-start justify-between gap-10 text-left md:flex-row"
+          class="flex items-center gap-2.5 text-[11px] font-bold tracking-wider text-[#B5A290]"
         >
-          <!-- Coluna 1: Marca -->
-          <div class="flex-[1.5]">
-            <h2
-              class="m-0 mb-1 font-serif text-5xl leading-[1.1] font-bold text-[#fdf5eb]"
-            >
-              Raposa<br />& Grão
-            </h2>
-            <p class="m-0 text-[1.2rem] tracking-[1px] text-[#c9b195]">
-              Cafeteria
-            </p>
-          </div>
-
-          <!-- Coluna 2: Sobre -->
-          <div class="flex-1">
-            <h3 class="mt-0 mb-5 text-[1.1rem] font-bold text-white">Sobre</h3>
-            <ul class="m-0 list-none space-y-3 p-0">
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Company</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Assinatura & Blog</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Kits & Grãos</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Nossa História</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Ache uma Loja</a
-                >
-              </li>
-            </ul>
-          </div>
-
-          <!-- Coluna 3: Legal -->
-          <div class="flex-1">
-            <h3 class="mt-0 mb-5 text-[1.1rem] font-bold text-white">Legal</h3>
-            <ul class="m-0 list-none space-y-3 p-0">
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Termos de Uso</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Privacy Policy</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Cookie Policy</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Carreiras</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Contatos</a
-                >
-              </li>
-            </ul>
-          </div>
-
-          <!-- Coluna 4: Suporte -->
-          <div class="flex-1">
-            <h3 class="mt-0 mb-5 text-[1.1rem] font-bold text-white">
-              Suporte
-            </h3>
-            <ul class="m-0 list-none space-y-3 p-0">
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Atendimento</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Aplicativo</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Fale Conosco</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="text-[0.95rem] text-[#c9b195] no-underline transition-colors duration-200 hover:text-white"
-                  >Suporte</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Telefone -->
-        <div class="my-5 w-full text-right">
-          <span class="text-[1.4rem] font-bold tracking-[0.5px] text-white">
-            XX-0000-000
+          <span class="font-serif italic">VISA</span>
+          <span class="inline-flex items-center">
+            <span class="h-3 w-3 rounded-full bg-white/30"></span>
+            <span class="-ml-1.5 h-3 w-3 rounded-full bg-white/50"></span>
+          </span>
+          <span>elo</span>
+          <span class="inline-flex items-center gap-1">
+            <i class="bx bxs-grid-alt text-xs"></i>
+            pix
           </span>
         </div>
-
-        <hr class="mt-2.5 mb-5 border-0 border-t-[3px] border-white/10" />
-
-        <!-- Base inferior -->
-        <div
-          class="flex flex-col items-center justify-between gap-2 text-[0.85rem] text-[#a38c76] sm:flex-row"
+        <a
+          href="#"
+          class="text-[#B5A290] no-underline transition-colors hover:text-white"
         >
-          <p class="m-0">&copy; 2026 Raposa & Grão. All rights reserved.</p>
-          <div>
-            <a
-              href="#"
-              class="font-bold text-white no-underline hover:underline"
-              >Follow us</a
-            >
-          </div>
-        </div>
-      </section>
-    </footer>
+          Siga-nos: @raposaegrao
+        </a>
+      </div>
+    </div>
+  </section>
+</footer>
+
 
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
